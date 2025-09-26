@@ -1,0 +1,42 @@
+variant,Recall@k,Faithfulness,Correctness,CtxPrecision,Latency_s,Tokens_In,Tokens_Out,Cost_$,run_dir
++Rerank+Compression,,,,,0.987,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-142848
++Rerank+Compression (gen),,,,,0.162,785.0,1.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-142848
++Rerank+Compression (gen),,,,,1.464,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-142848
++Rerank+Compression,,,,,0.949,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150222
++Rerank+Compression,,,,,0.88,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
++Rerank+Compression (gen),,,,,1.599,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.908,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.924,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,1.465,810.7,255.3,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.93,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-150823
++Rerank+Compression,,,,,1.011,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-155951
++Rerank+Compression (gen),,,,,1.592,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-155951
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.911,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-155951
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.925,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-155951
++Rerank+Compression,,,,,1.033,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-161042
++Rerank+Compression (gen),,,,,1.571,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-161042
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,0.894,421.0,155.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-161042
+Week5-1: +Rerank+Compression (eval),0.0,0.167,0.0,0.0,1.478,796.8,255.7,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-161042
++Rerank+Compression,,,,,1.0,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-162938
++Rerank+Compression (gen),,,,,1.529,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-162938
+Week5-1: +Rerank+Compression (eval),0.0,0.0,0.0,0.0,1.484,796.8,255.7,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-162938
++Rerank+Compression,,,,,2.929,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
++Rerank+Compression (gen),,,,,1.569,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
+Week5-1: +Rerank+Compression (eval),1.0,0.0,0.0,0.208,1.481,786.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
+Week5-1: +Rerank+Compression+Extractive (eval),1.0,0.0,0.0,0.208,1.254,372.5,216.7,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
+Week5-1: +Rerank+Compression (eval),1.0,0.0,0.0,0.208,1.467,786.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
++Rerank+Compression (gen),,,,,1.435,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
++Rerank+Compression (gen),,,,,1.45,799.0,256.0,0.003559,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-164214
++Rerank+Compression,,,,,0.765,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-170506
++Rerank+Compression (gen),,,,,1.523,799.0,256.0,0.003559,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-170506
+Week5-1: +Rerank+Compression+Extractive (eval),1.0,0.0,0.0,0.208,1.26,372.5,216.7,0.002632,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-170506
+Week5-1: +Rerank+Compression (eval),1.0,0.0,0.0,0.208,1.467,786.0,256.0,0.003542,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-170506
++Rerank+Compression,,,,,0.998,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-173611
++Rerank+Compression (gen),,,,,1.532,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-173611
++Multimodal (captions) (gen),,,,,1.375,946.0,220.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-201547
++Multimodal (captions) (gen),,,,,1.25,946.0,220.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-201547
++Multimodal (captions) (gen),,,,,1.249,946.0,220.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-201547
++Multimodal (captions) (gen),,,,,1.361,920.0,220.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-204042
++Multimodal (captions) (eval),1.0,0.0,0.0,0.208,1.296,803.0,220.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-204638
++Rerank+Compression,,,,,0.822,,,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-204654
++Rerank+Compression (gen),,,,,1.451,799.0,256.0,,/home/manny-buff/projects/capstone/hw-rag/runs/week5_20250925-204654

@@ -1,0 +1,7 @@
+/hw-rag/data/
+/hw-rag/models/
+/hw-rag/chroma_store/
+/hw-rag/vecdb/
+/hw-rag/runs/**/captions.jsonl
+/hw-rag/runs/**/captions.csv
+/hw-rag/runs/**/ablation_results.csv
